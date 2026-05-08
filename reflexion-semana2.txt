@@ -1,0 +1,9 @@
+Es importante que un desarrollador sepa usar la terminal porque le permite navegar y organizar archivos de manera rápida y eficiente dentro de un proyecto.
+Comandos como pwd ayudan a saber en qué carpeta se encuentra trabajando.
+Con ls puede ver los archivos y carpetas disponibles en el proyecto.
+El comando cd permite moverse entre directorios fácilmente.
+mkdir sirve para crear nuevas carpetas y mantener una buena organización del código.
+Con touch se pueden crear archivos rápidamente desde la terminal.
+Estas herramientas ayudan a trabajar de forma más ordenada y profesional.
+Además, muchas tecnologías y herramientas de desarrollo funcionan desde la línea de comandos.
+Dominar la terminal mejora la productividad y facilita el trabajo en proyectos grandes y en equipo.

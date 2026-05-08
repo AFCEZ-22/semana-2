@@ -1,0 +1,17 @@
+pwd
+ls
+cd ..
+ls
+cd Andre
+pwd
+ls
+cd OneDrive
+ls
+cd desktop
+ls
+mkdir 'semana 2'
+cd 'semanada 2'
+touch preguntas-semana2.txt
+ls
+touch comandos-terminal.txt
+touch reflexion-semana2.txt
